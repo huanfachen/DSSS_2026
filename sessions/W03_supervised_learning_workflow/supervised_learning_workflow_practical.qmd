@@ -44,9 +44,9 @@ This week, we will continue using the London Fire Brigade (LFB) dataset for supe
 Remember in predicting daily LFB callouts, we used a random forest model and a train-test split:
 
 ```{python}
-# import data from https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_daily_data.csv
+# import data from https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_daily_data.csv
 import pandas as pd
-df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_daily_data.csv")
+df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_daily_data.csv")
 
 # using Random Forest to predict IncidentCount using weather, weekday, weekend, and bank holiday info
 from sklearn.ensemble import RandomForestRegressor
@@ -126,7 +126,7 @@ We will start with defining the hyperparameters to tune and their possible value
 # from sklearn.ensemble import RandomForestRegressor
 # from sklearn.metrics import r2_score
 
-# df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_daily_data.csv")
+# df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_daily_data.csv")
 
 # feature_cols = ['TX', 'TN', 'TG', 'SS', 'SD','RR','QQ', 'PP','HU','CC', 'IsWeekend', 'IsBankHoliday', 'weekday']
 # X = df_lfb_daily[feature_cols]
@@ -212,7 +212,7 @@ from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import r2_score
 
 # load and sort by date to respect time order
-df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_daily_data.csv")
+df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_daily_data.csv")
 df_lfb_daily['DateOfCall'] = pd.to_datetime(df_lfb_daily['DateOfCall'])
 
 # sort by date

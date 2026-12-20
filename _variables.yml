@@ -1,13 +1,13 @@
-version: 2025
+version: 2026
 
 module:
   code: "CASA0006"
   name: "Data Science for Spatial Systems"
   abbr: "DSSS"
-  web: "https://huanfachen.github.io/DSSS_2025"
-  github-web: "https://github.com/huanfachen/DSSS_2025"
+  web: "https://huanfachen.github.io/DSSS_2026"
+  github-web: "https://github.com/huanfachen/DSSS_2026"
 
 assess:
-  deadline-date: "Monday, 27 April 2026"
+  deadline-date: "Monday, 3 May 2027"
   deadline-time: "10:00"
 

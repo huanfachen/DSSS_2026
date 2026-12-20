@@ -58,12 +58,12 @@ We will start with a regression tree to predict daily LFB callouts using weather
 Firstly, we import the dataset and prepare the train-test split. 
 
 ```{python}
-# import data from https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_daily_data.csv
+# import data from https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_daily_data.csv
 import pandas as pd
 # suppress warnings
 import warnings
 warnings.filterwarnings('ignore')
-df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_daily_data.csv")
+df_lfb_daily = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_daily_data.csv")
 
 # using Random Forest to predict IncidentCount using weather, weekday, weekend, and bank holiday info
 from sklearn.ensemble import RandomForestRegressor
@@ -271,11 +271,11 @@ We will now apply the same workflow to the classification task of predicting fal
 First, we will import the dataset and prepare the train-test split.
 
 ```{python}
-# import data from https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_data.csv
+# import data from https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_data.csv
 import pandas as pd
 from sklearn.model_selection import train_test_split
 
-df_lfb = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2025/refs/heads/main/data/LFB_2023_data.csv")
+df_lfb = pd.read_csv("https://raw.githubusercontent.com/huanfachen/DSSS_2026/refs/heads/main/data/LFB_2023_data.csv")
 # add DayOfWeek column
 df_lfb['DayOfWeek'] = pd.to_datetime(df_lfb['DateOfCall']).dt.day_name()
 # remove 'Special Service' type

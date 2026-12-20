@@ -1,7 +1,7 @@
 website:
   title: "Data Science for Spatial Systems"
   image: "img/logo/full_sm.png"
-  repo-url: https://github.com/huanfachen/DSSS_2025/
+  repo-url: https://github.com/huanfachen/DSSS_2026/
   repo-actions: [issue]
   favicon: "/img/favicon.ico"
   open-graph: 
@@ -15,7 +15,7 @@ website:
     center: "![](/img/logo/logo_only_sm.png){height=25} Data Science for Spatial Systems"
     right: 
       - icon: github
-        href: https://github.com/huanfachen/DSSS_2025
+        href: https://github.com/huanfachen/DSSS_2026
       - icon: LinkedIn 
         href: https://www.linkedin.com/in/huanfa-chen/
   navbar:
