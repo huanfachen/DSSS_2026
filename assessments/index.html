@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>CASA0006 Assessment Guidelines 2025-2026 – Data Science for Spatial Systems</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="..//img/favicon.ico" rel="icon">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-315849e9e7634edc2f71e8ae1fbee747.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-315849e9e7634edc2f71e8ae1fbee747.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-315849e9e7634edc2f71e8ae1fbee747.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-1784a063a1fdec25854ec00267d7607b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1784a063a1fdec25854ec00267d7607b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-1784a063a1fdec25854ec00267d7607b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<meta property="og:title" content="CASA0006 Assessment Guidelines 2025-2026 – Data Science for Spatial Systems">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://huanfachen.github.io/DSSS_2026/img/logo/full_sm.png">
+<meta property="og:site_name" content="Foundations">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image:height" content="102">
+<meta property="og:image:width" content="77">
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-md " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../img/logo/logo_only_sm.png" alt="" class="navbar-logo light-content">
+    <img src="../img/logo/logo_only_sm.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../index.html">
+    <span class="navbar-title">Data Science for Spatial Systems</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../setup/index.html"> 
+<span class="menu-text">Setup</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-week-by-week" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Week-by-Week</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-week-by-week">    
+        <li>
+    <a class="dropdown-item" href="../sessions/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Part 1: Supervised Learning</li>
+        <li>
+    <a class="dropdown-item" href="../sessions/week1.html">
+ <span class="dropdown-text">1. Introduction to machine learning</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week2.html">
+ <span class="dropdown-text">2. Supervised Learning Metrics</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week3.html">
+ <span class="dropdown-text">3. Supervised Learning Workflow</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Part 2: Methods</li>
+        <li>
+    <a class="dropdown-item" href="../sessions/week4.html">
+ <span class="dropdown-text">4. Tree-based Methods</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week5.html">
+ <span class="dropdown-text">5. Neural Networks</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week6.html">
+ <span class="dropdown-text">6. Graph Neural Networks</span></a>
+  </li>  
+        <li><hr class="dropdown-divider"></li>
+        <li class="dropdown-header">Part 3: Advanced Topics</li>
+        <li>
+    <a class="dropdown-item" href="../sessions/week7.html">
+ <span class="dropdown-text">7. Model Interpretation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week8.html">
+ <span class="dropdown-text">8. Feature Selection</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week9.html">
+ <span class="dropdown-text">9. Imbalanced Data</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../sessions/week10.html">
+ <span class="dropdown-text">10. Testing Machine Learning Systems</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../references.html">
+ <span class="dropdown-text">Bibliography</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-assessments" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Assessments</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-assessments">    
+        <li>
+    <a class="dropdown-item" href="../assessments/index.html">
+ <span class="dropdown-text">Overview</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../help.html"> 
+<span class="menu-text">Getting Help</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <a class="flex-grow-1 no-decor" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+          <h1 class="quarto-secondary-nav-title">CASA0006 Assessment Guidelines 2025-2026</h1>
+        </a>     
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Section">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
+      <a href="../index.html" class="sidebar-logo-link">
+      <img src="../img/logo/full_md.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="../img/logo/full_md.png" alt="" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      </a>
+      </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../assessments/index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Overview</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#assessment-steps" id="toc-assessment-steps" class="nav-link" data-scroll-target="#assessment-steps">Assessment Steps</a>
+  <ul class="collapse">
+  <li><a href="#select-a-main-dataset" id="toc-select-a-main-dataset" class="nav-link" data-scroll-target="#select-a-main-dataset">1. Select a Main Dataset</a></li>
+  <li><a href="#define-your-research-question" id="toc-define-your-research-question" class="nav-link" data-scroll-target="#define-your-research-question">2. Define Your Research Question</a></li>
+  <li><a href="#augment-your-data-optional" id="toc-augment-your-data-optional" class="nav-link" data-scroll-target="#augment-your-data-optional">3. Augment Your Data (Optional)</a></li>
+  <li><a href="#structure-your-analysis" id="toc-structure-your-analysis" class="nav-link" data-scroll-target="#structure-your-analysis">4. Structure Your Analysis</a></li>
+  <li><a href="#choose-your-methods" id="toc-choose-your-methods" class="nav-link" data-scroll-target="#choose-your-methods">5. Choose Your Methods</a></li>
+  <li><a href="#include-required-notebook-sections" id="toc-include-required-notebook-sections" class="nav-link" data-scroll-target="#include-required-notebook-sections">6. Include Required Notebook Sections</a></li>
+  </ul></li>
+  <li><a href="#marking-scheme" id="toc-marking-scheme" class="nav-link" data-scroll-target="#marking-scheme">Marking Scheme</a></li>
+  <li><a href="#key-considerations" id="toc-key-considerations" class="nav-link" data-scroll-target="#key-considerations">Key Considerations</a>
+  <ul class="collapse">
+  <li><a href="#use-rate-not-count" id="toc-use-rate-not-count" class="nav-link" data-scroll-target="#use-rate-not-count">1. Use Rate, Not Count</a></li>
+  <li><a href="#use-credible-references" id="toc-use-credible-references" class="nav-link" data-scroll-target="#use-credible-references">2. Use Credible References</a></li>
+  <li><a href="#choose-methods-wisely" id="toc-choose-methods-wisely" class="nav-link" data-scroll-target="#choose-methods-wisely">3. Choose Methods Wisely</a></li>
+  </ul></li>
+  <li><a href="#major-problems-to-avoid" id="toc-major-problems-to-avoid" class="nav-link" data-scroll-target="#major-problems-to-avoid">Major Problems to Avoid</a></li>
+  <li><a href="#submission" id="toc-submission" class="nav-link" data-scroll-target="#submission">Submission</a>
+  <ul class="collapse">
+  <li><a href="#what-to-submit" id="toc-what-to-submit" class="nav-link" data-scroll-target="#what-to-submit">What to Submit</a></li>
+  <li><a href="#critical-rules" id="toc-critical-rules" class="nav-link" data-scroll-target="#critical-rules">Critical Rules</a></li>
+  <li><a href="#dataset-requirements" id="toc-dataset-requirements" class="nav-link" data-scroll-target="#dataset-requirements">Dataset Requirements</a></li>
+  <li><a href="#library-requirements" id="toc-library-requirements" class="nav-link" data-scroll-target="#library-requirements">Library Requirements</a></li>
+  <li><a href="#execution-requirements" id="toc-execution-requirements" class="nav-link" data-scroll-target="#execution-requirements">Execution Requirements</a></li>
+  </ul></li>
+  <li><a href="#exporting-to-pdf" id="toc-exporting-to-pdf" class="nav-link" data-scroll-target="#exporting-to-pdf">Exporting to PDF</a>
+  <ul class="collapse">
+  <li><a href="#steps-to-export" id="toc-steps-to-export" class="nav-link" data-scroll-target="#steps-to-export">Steps to Export</a></li>
+  <li><a href="#moodle-warning" id="toc-moodle-warning" class="nav-link" data-scroll-target="#moodle-warning">Moodle Warning</a></li>
+  </ul></li>
+  <li><a href="#checklist-before-submission" id="toc-checklist-before-submission" class="nav-link" data-scroll-target="#checklist-before-submission">Checklist before submission</a></li>
+  </ul>
+<div class="toc-actions"><ul><li><a href="https://github.com/huanfachen/DSSS_2026/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title d-none d-lg-block">CASA0006 Assessment Guidelines 2025-2026</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<p>This individual assignment aims to test your ability to conduct in-depth spatial data analysis using methods from this module. You are required to submit a single Python Notebook which contains both the code required to conduct the data analysis and accompanying text which provides context and interpretation.</p>
+</section>
+<section id="assessment-steps" class="level2">
+<h2 class="anchored" data-anchor-id="assessment-steps">Assessment Steps</h2>
+<section id="select-a-main-dataset" class="level3">
+<h3 class="anchored" data-anchor-id="select-a-main-dataset">1. Select a Main Dataset</h3>
+<p>You are recommended to choose one of the following datasets and define a research question that relates to <strong>urban or spatial processes</strong>. Feel free to use a subset of the chosen dataset, such as focusing on a specific crime type or a type of traffic incidents.</p>
+<p>If you wish to use a different dataset, you are welcome to do so, as long as the dataset is relevant to urban or spatial processes and is appropriate for the analysis.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Dataset</th>
+<th>Link</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>London Crime Records</strong></td>
+<td><a href="https://data.london.gov.uk/dataset/recorded_crime_summary">data.london.gov.uk</a></td>
+<td>Crime data across London</td>
+</tr>
+<tr class="even">
+<td><strong>Childhood Obesity Prevalence</strong></td>
+<td><a href="https://data.london.gov.uk/dataset/prevalence-childhood-obesity-borough">data.london.gov.uk</a></td>
+<td>Obesity rates by borough, ward, and MSOA</td>
+</tr>
+<tr class="odd">
+<td><strong>Road Safety Data (UK)</strong></td>
+<td><a href="https://www.data.gov.uk/dataset/cb7ae6f0-4be6-4935-9277-47e5ce24a11f/road-accidents-safety-data">data.gov.uk</a></td>
+<td>Incident location, severity, weather, road conditions, vehicle types, etc.</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="define-your-research-question" class="level3">
+<h3 class="anchored" data-anchor-id="define-your-research-question">2. Define Your Research Question</h3>
+<p>Your research question should be specific and clear. Examples: - “What is the relationship between crime rates and local deprivation in London?” - “Is it possible to predict childhood obesity prevalence using socio-demographic variables?” - “How do road accident rates vary by location and weather conditions in the UK?”</p>
+</section>
+<section id="augment-your-data-optional" class="level3">
+<h3 class="anchored" data-anchor-id="augment-your-data-optional">3. Augment Your Data (Optional)</h3>
+<p>You can enhance your main dataset with additional datasets from: - Census and demographic data - Social indicators - Economic factors - Environmental variables</p>
+</section>
+<section id="structure-your-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="structure-your-analysis">4. Structure Your Analysis</h3>
+<p>You need to use the <a href="Template_submission_CASA0006.ipynb">notebook template</a> for this assessment.</p>
+<p>The analysis should be captured in a <strong>single Python notebook</strong> containing: - All code for data analysis - Full documentation of the analysis process - Interpretation of results - Narrative text (max 1500 words, code/comments not included)</p>
+</section>
+<section id="choose-your-methods" class="level3">
+<h3 class="anchored" data-anchor-id="choose-your-methods">5. Choose Your Methods</h3>
+<p>You can use <em>up to 4 methods</em> that are appropriate for your research question.</p>
+</section>
+<section id="include-required-notebook-sections" class="level3">
+<h3 class="anchored" data-anchor-id="include-required-notebook-sections">6. Include Required Notebook Sections</h3>
+<p>Your notebook must include these sections:</p>
+<ol type="1">
+<li><strong>Introduction</strong>
+<ul>
+<li>Include at least 3 relevant studies from credible sources (Google Scholar, CrossRef, etc.)</li>
+<li>Set the context for your research</li>
+</ul></li>
+<li><strong>Research Questions</strong>
+<ul>
+<li>State explicitly, ending with a question mark</li>
+<li>Example: “What is the relationship between Covid-19 mortality rate and local deprivation in the UK?”</li>
+</ul></li>
+<li><strong>Data</strong>
+<ul>
+<li>Describe your datasets</li>
+<li>Explain any preprocessing or cleaning</li>
+</ul></li>
+<li><strong>Methodology</strong>
+<ul>
+<li>Explain the methods you chose and why</li>
+<li>Connect them to your research question</li>
+</ul></li>
+<li><strong>Results and Discussion</strong>
+<ul>
+<li>Present findings clearly</li>
+<li>Interpret results in context</li>
+</ul></li>
+<li><strong>Conclusion</strong>
+<ul>
+<li>Summarise key findings</li>
+<li>Discuss implications</li>
+</ul></li>
+<li><strong>References</strong>
+<ul>
+<li>Use credible sources only</li>
+</ul></li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="marking-scheme" class="level2">
+<h2 class="anchored" data-anchor-id="marking-scheme">Marking Scheme</h2>
+<p>Your work will be assessed across these categories:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Category</th>
+<th>Weight</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analysis context and research questions</td>
+<td>15%</td>
+</tr>
+<tr class="even">
+<td>Data collection, handling, and presentation</td>
+<td>15%</td>
+</tr>
+<tr class="odd">
+<td>Correctness, depth, and scope of data analysis</td>
+<td>35%</td>
+</tr>
+<tr class="even">
+<td>Visualisation</td>
+<td>10%</td>
+</tr>
+<tr class="odd">
+<td>Quality of writing</td>
+<td>15%</td>
+</tr>
+<tr class="even">
+<td>Creativity of analytical work</td>
+<td>10%</td>
+</tr>
+</tbody>
+</table>
+<p>A more details marking scheme is below:</p>
+<div id="a7d971d3" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display cell-output-markdown">
+<table class="caption-top table table-sm table-striped small">
+<colgroup>
+<col style="width: 0%">
+<col style="width: 1%">
+<col style="width: 19%">
+<col style="width: 13%">
+<col style="width: 18%">
+<col style="width: 19%">
+<col style="width: 18%">
+<col style="width: 8%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: right;"></th>
+<th style="text-align: left;">Criterion</th>
+<th style="text-align: left;">A+ (80-100%)</th>
+<th style="text-align: left;">A (70-79%)</th>
+<th style="text-align: left;">B (60-69%)</th>
+<th style="text-align: left;">C (50-59%)</th>
+<th style="text-align: left;">Fail (near pass) (40-49%)</th>
+<th style="text-align: left;">Fail (1-39%)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">0</td>
+<td style="text-align: left;">Analysis context and research questions (15%)</td>
+<td style="text-align: left;">The report focuses on an analysis and interpretation of the dataset chosen. Each component of analysis, visualisation, database structure is detailed in the context of the overall project. The report overall conveys, excellently, the rationale of the methodology undertaken and the visualisations created compliment the story behind the data analysis extremely well. The project’s background references are framed extensively to wider projects/academic literature, far beyond that on the prescribed reading list. The research question is very interesting and insightful.</td>
+<td style="text-align: left;">The report focuses on an analysis and interpretation of the dataset chosen. The report conveys the story behind the analysis well and the dataset chosen compliments the story and analysis undertaken. The project’s background references are framed well to wider projects/academic literature, with few to no inaccurate bibliography or citations. The research question is well thought out.</td>
+<td style="text-align: left;">The report focuses on the analysis. The wider context of the work is clearly defined and how the work places in the wider context of research. The report conveys the story behind the analysis but some flaws in execution of the analysis distract from the overall narrative of the submission. The project’s background references are framed broadly to wider projects/academic literature. There may be some inaccuracies bibliography or citations. The research question is adequate and reflects some critical thinking of the topic.</td>
+<td style="text-align: left;">The report shows a basic understanding of analysis and the data set chosen is limited in analytical scope. The story of the analysis is broken and the work raises more questions of the data then the work answers. The work satisfies the techniques that were taught during lectures but the wrong analytical techniques have been applied to the dataset. The project’s background references are framed but may be limited to the prescribed reading list/datasets. There may be obvious inaccuracies bibliography or citations. A fair research question is proposed but is not interesting.</td>
+<td style="text-align: left;">The report shows a basic understanding of an analysis, but the data set chosen is unsuitable for an analysis. The story of the analysis is broken and incoherent. The work raises more questions of the data then the work answers. The report details the wrong techniques to analyse the data and provides no insight to the data being analysed. Very little background research is evident beyond use of the datasets. Bibliography may be incomplete or inconsistent and citations poor. A research question is proposed but needs substantial improvements.</td>
+<td style="text-align: left;">A poor attempt at the problem using an unsuitable dataset. The story behind the analysis is not present and the report has been rushed and thrown together haphazardly. There is no evidence of wider background research at all. No research questions.</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">Data collection handling, and presentation (15%)</td>
+<td style="text-align: left;">A detailed description of the data is present. Data has been extensively treated and justified in preparation for analysis. There is a table that describes the variables selected for analysis so that the readers can easily understand the variables used for analysis.</td>
+<td style="text-align: left;">A detailed description of the data is present. Data has been extensively treated and justified in preparation for analysis. There is a table that describes the variables selected for analysis.</td>
+<td style="text-align: left;">A detailed description of the data is present. Data has been treated and justified in preparation for analysis. There are no obvious errors in variable selection.</td>
+<td style="text-align: left;">A detailed description of the data is present, including data provider, country, and URL (if the URL exists). Data has been treated in preparation for analysis. There are obvious errors in variable selection, for example, including identification columns for analysis, or incorrectly treating categorical variable as numerical ones.</td>
+<td style="text-align: left;">There is some description of the dataset but essential information is missing, such as provider, country, or URL (if the URL exists). Data is incomplete and is not compatible for data analysis. The data is unstructured and no obvious work has been carried out on the dataset.</td>
+<td style="text-align: left;">No data source has been identified or collected, or data source incomplete and unavailable.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">Correctness, depth and scope of data analysis (35%)</td>
+<td style="text-align: left;">The work shows extensive knowledge of the topic chosen and an in-depth understanding of the links between the problem, data and method(s) employed to solve it. Shows considerable insight into any shortcomings of the analysis and demonstrates critical reflection on the finished product.</td>
+<td style="text-align: left;">The work shows good knowledge of the chosen topic and a clear appreciation of the links between the problem, data and method(s) employed to solve it. Critical appraisal of the finished product is thoughtful and relevant. No errors in the notebook.</td>
+<td style="text-align: left;">The work shows good knowledge of the chosen topic although there may be some minor issues with the choice of data and/or methods at the lower end of the scale. At the upper end of the scale, matching data and/or method to the problem is sound. Some evidence of critical reflection is displayed. Some minor errors in the code.</td>
+<td style="text-align: left;">The work shows a dequate knowledge of the chosen topic but choice of data and/or methods could have been better. Critical reflection may be poor, or lacking entirely at the lower end of the scale. There are a few errors in the code but they don’t impact the presentation of the work.</td>
+<td style="text-align: left;">The work shows poor knowledge of the chosen topic and the choice of data and/or methods is ill logical. Critical reflection is an alien concept. There are existing errors in the code which prevent the code from executing, or the results of coding are largely different from the discussion in the text.</td>
+<td style="text-align: left;">The work shows that methods taught were not understood at all.</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">Visualisation (10%)</td>
+<td style="text-align: left;">Figures used to convey the visualisation of data analysed are of publishable quality; they are clear, well labelled and convey the intended information expertly.</td>
+<td style="text-align: left;">Figures used to convey the visualisation of data analysed are excellent; they are clear, well labelled and wholly appropriate. Visuals complement the report and display an understanding of the methodology executed within the report.</td>
+<td style="text-align: left;">Figures used to convey the visualisation of data analysed are overall good and well chosen, but at the lower end of the scale may contain minor errors. Visuals are lacking in clarity.</td>
+<td style="text-align: left;">Figures used to convey the visualisation of data analysed are adequate but errors detract from their usefulness. Visuals are lacking in context. The graphics may not be referenced within the document.</td>
+<td style="text-align: left;">Figures used to convey the visualisation of data analysed are poor and do not aid understanding in any way. The graphics are not referenced within the document and are out of order/place.</td>
+<td style="text-align: left;">Figures used to convey the visualisation of data analysed are bad or missing entirely.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Quality of writing (15%)</td>
+<td style="text-align: left;">The final piece of work is presented to a professional standard. Exceptionally well written; stylish with no errors in spelling, punctuation or grammar. The piece of work is clearly and logically structured and enjoyable to read.</td>
+<td style="text-align: left;">The final piece of work is presented very well and would only require minor editing. Very well written with virtually no errors in spelling, punctuation or grammar. The piece of work is clearly and logically structured and flows well.</td>
+<td style="text-align: left;">A good, well written piece of work with few errors in spelling, punctuation or grammar. The work shows structure and is clearly presented. The work may require the odd edit.</td>
+<td style="text-align: left;">The final piece of work may lack polish and would need attention. A more-or-less competent piece of work but may contain some errors in spelling, punctuation or grammar. The may lack structure and presentation could be improved.</td>
+<td style="text-align: left;">The final piece is poorly presented and would need serious editing. A more-or-less weak piece of work containing a number of errors in spelling, punctuation or grammar. The piece may lack any kind of structure.</td>
+<td style="text-align: left;">The final piece is very badly presented. Only a complete re-write would bring it up to standard. A poor piece of work. Written English is bad, with numerous errors in spelling, punctuation and grammar.</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">Creativity of analytical work (10%)</td>
+<td style="text-align: left;">The work is outstandingly creative and approaches the problem within a clear and analytical mind set. The execution of the analysis is also excellent and shows meticulous planning and understanding to the problem being addressed. The execution of the analysis is sound and the student has demonstrated understanding to the analytical process. At each stage the narrative is inferred by the analysis of the previous stage and the analysis has been planned from the outset.</td>
+<td style="text-align: left;">The work is creative in the execution and shows that the student has thoroughly about the problem being tackled. At each stage the narrative is inferred by the analysis of the previous stage and the analysis has been planned from the outset.</td>
+<td style="text-align: left;">The work is creative in nature, both in the execution and the thought process is apparent within the narrative. The execution is sound and the student has demonstrated understanding to the analytical process.</td>
+<td style="text-align: left;">The works shows some creativity which is satisfactory, but some flaws in the execution or assertions are made within the work.</td>
+<td style="text-align: left;">The work shows little to no creativity but falls short in the execution and understanding.</td>
+<td style="text-align: left;">The work shows no creativity or relevance in research questions or methods, and there are major problems in the execution.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<hr>
+</section>
+<section id="key-considerations" class="level2">
+<h2 class="anchored" data-anchor-id="key-considerations">Key Considerations</h2>
+<section id="use-rate-not-count" class="level3">
+<h3 class="anchored" data-anchor-id="use-rate-not-count">1. Use Rate, Not Count</h3>
+<p>In most analysis, <strong>rate is more appropriate than count</strong> because it normalises data by accounting for population size or scale.</p>
+<p><strong>Example:</strong> In road safety research, calculate the rate of traffic incidents by normalising the count of incidents by traffic volume or population size.</p>
+</section>
+<section id="use-credible-references" class="level3">
+<h3 class="anchored" data-anchor-id="use-credible-references">2. Use Credible References</h3>
+<ul>
+<li>References must be relevant and credible (Google Scholar, CrossRef)</li>
+<li><strong>Do not use</strong> unverified references generated by LLM - this is BAD ACADEMIC PRACTICE and will be penalised</li>
+</ul>
+</section>
+<section id="choose-methods-wisely" class="level3">
+<h3 class="anchored" data-anchor-id="choose-methods-wisely">3. Choose Methods Wisely</h3>
+<ul>
+<li>Ensure all methods are directly relevant to your research question</li>
+<li>Avoid including irrelevant or excessive methods; this reduces submission quality</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="major-problems-to-avoid" class="level2">
+<h2 class="anchored" data-anchor-id="major-problems-to-avoid">Major Problems to Avoid</h2>
+<p>A high-quality submission (distinction/merit level) should NOT contain these issues:</p>
+<ol type="1">
+<li>❌ <strong>ID Columns</strong> - Including identification columns for analysis without justification</li>
+<li>❌ <strong>Categorical as Numerical</strong> - Treating categorical variables as numerical ones incorrectly</li>
+<li>❌ <strong>Code-Discussion Mismatch</strong> - Inconsistency between code results and discussion (e.g.&nbsp;model accuracy differs)</li>
+<li>❌ <strong>Code Errors</strong> - Code in the notebook is not run or contains errors</li>
+<li>❌ <strong>Notebook-PDF Mismatch</strong> - Python notebook and PDF file are largely different</li>
+<li>❌ <strong>Excess printing dataframe</strong> - Printing large dataframes frequently or after each step is not necessary</li>
+</ol>
+<hr>
+</section>
+<section id="submission" class="level2">
+<h2 class="anchored" data-anchor-id="submission">Submission</h2>
+<p>The deadline for the assessment is Monday, 3 May 2027 @ 10:00.</p>
+<section id="what-to-submit" class="level3">
+<h3 class="anchored" data-anchor-id="what-to-submit">What to Submit</h3>
+<p><strong>Part 1:</strong> Python notebook (or .zip file with notebook + dataset files)<br>
+<strong>Part 2:</strong> PDF file exported from the notebook</p>
+<p>Submit <strong>both parts separately</strong> in two tabs on Moodle. The submission timestamp is based on the later of the two parts.</p>
+</section>
+<section id="critical-rules" class="level3">
+<h3 class="anchored" data-anchor-id="critical-rules">Critical Rules</h3>
+<p><strong>You will receive a mark of 0 if:</strong></p>
+<ul>
+<li>You fail to submit either Part 1 or Part 2</li>
+<li>The content of Part 2 is largely different from Part 1</li>
+</ul>
+</section>
+<section id="dataset-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="dataset-requirements">Dataset Requirements</h3>
+<ul>
+<li>Share your dataset in a <strong>GitHub repository</strong> and remotely read it in the notebook (e.g.&nbsp;using <code>read_csv</code>)</li>
+<li>If data size exceeds 100 MB (GitHub limit), submit a .zip file with the notebook and data</li>
+</ul>
+</section>
+<section id="library-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="library-requirements">Library Requirements</h3>
+<ul>
+<li>If possible, use only libraries from the <strong>recommended computing environment</strong> (Podman/Docker/Anaconda)</li>
+<li>If you must use other libraries (including fastai):
+<ul>
+<li>Clearly state the library names and version numbers</li>
+</ul></li>
+</ul>
+</section>
+<section id="execution-requirements" class="level3">
+<h3 class="anchored" data-anchor-id="execution-requirements">Execution Requirements</h3>
+<ul>
+<li><strong>Notebook must execute within 1 hour</strong> at submission; please remove unnecessary coding from the notebook</li>
+<li>Use Jupyter’s ‘Restart &amp; Rerun all’ before submission to verify viability</li>
+<li>If data preprocessing requires significant time, you may provide preprocessed data with a detailed description</li>
+</ul>
+<div class="callout callout-style-default callout-warning callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Warning
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Penalty will apply if the code is not run or results contain errors or are not clearly presented.</p>
+</div>
+</div>
+<hr>
+</section>
+</section>
+<section id="exporting-to-pdf" class="level2">
+<h2 class="anchored" data-anchor-id="exporting-to-pdf">Exporting to PDF</h2>
+<section id="steps-to-export" class="level3">
+<h3 class="anchored" data-anchor-id="steps-to-export">Steps to Export</h3>
+<ol type="1">
+<li>In the web browser running your notebook, right-click</li>
+<li>Select <strong>‘Print’</strong></li>
+<li>In the printer dialog, select <strong>‘Save as PDF’</strong></li>
+<li>Choose your save location</li>
+</ol>
+<p><strong>Alternative methods</strong> are acceptable as long as the PDF is <strong>text-selectable</strong>.</p>
+</section>
+<section id="moodle-warning" class="level3">
+<h3 class="anchored" data-anchor-id="moodle-warning">Moodle Warning</h3>
+<p>You may see a warning about supported file types when uploading your notebook (see below). You can <strong>safely ignore this</strong>.</p>
+<pre><code>You must upload a supported file type for this assignment. 
+
+Accepted file types are; .doc, .docx, .ppt, .pptx, .pps, .ppsx, .pdf, .txt, .htm, .html, .hwp, .odt, .wpd, .ps and .rtf</code></pre>
+<hr>
+</section>
+</section>
+<section id="checklist-before-submission" class="level2">
+<h2 class="anchored" data-anchor-id="checklist-before-submission">Checklist before submission</h2>
+<p>Before submitting, ensure:</p>
+<ul class="task-list">
+<li><label><input type="checkbox">Your notebook runs completely in under 1 hour. Don’t include lots of data pre-processing in the notebook.</label></li>
+<li><label><input type="checkbox">You’ve run ‘Restart &amp; Rerun all’ and all cells execute successfully</label></li>
+<li><label><input type="checkbox">Your research question is clearly stated</label></li>
+<li><label><input type="checkbox">All methods are appropriate for your research question</label></li>
+<li><label><input type="checkbox">Your visualisations are clear and meaningful</label></li>
+<li><label><input type="checkbox">Your writing is clear and accessible</label></li>
+<li><label><input type="checkbox">Your PDF is exported and text-selectable</label></li>
+<li><label><input type="checkbox">You’re submitting both notebook and PDF to Moodle</label></li>
+<li><label><input type="checkbox">Your notebook and PDF contain consistent content</label></li>
+</ul>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/huanfachen\.github\.io\/DSSS_2026\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p><a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> 2025–, Huanfa Chen, Adam Dennett, Bea Taylor</p>
+</div>   
+    <div class="nav-footer-center">
+<p><img src="../img/logo/logo_only_sm.png" height="25"> Data Science for Spatial Systems</p>
+<div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/huanfachen/DSSS_2026/issues/new" class="toc-action"><i class="bi bi-github"></i>Report an issue</a></li></ul></div></div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/huanfachen/DSSS_2026">
+      <i class="bi bi-github" role="img">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/huanfa-chen/">
+      <i class="bi bi-LinkedIn" role="img">
+</i> 
+    </a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
