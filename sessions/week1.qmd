@@ -1,0 +1,40 @@
+---
+format: html
+date: last-modified
+author: "Huanfa Chen"
+title: "Week 1"
+---
+
+## Introduction
+
+This week will introduce definition and types of machine learning.
+
+## Learning Objectives
+
+By the end of this week, you will be able to:
+
+1. Understand three primary types for machine learning.
+2. Understand key factors for machine learning success, including data, algorithms, and metrics.
+
+## Lecture 
+
+To access the lecture notes: [Lecture](W01_intro_machine_learning/intro_machine_learning.qmd)
+
+## Quiz
+
+To access the quiz on Moodle, please check [Moodle page](https://moodle.ucl.ac.uk/course/view.php?id=53572).
+
+## Practical
+
+:::{.callout-note}
+
+To save a copy of notebook to your own GitHub Repo: follow the GitHub link, click on `Raw` and then `Save File As...` to save it to your own computer. Make sure to change the extension from `.ipynb.txt` (which will probably be the default) to `.ipynb`before adding the file to *your* GitHub repository.
+
+:::
+
+To access the practical:
+
+1. [Preview](W01_intro_machine_learning/intro_machine_learning_practical.html)
+2. [Download](W01_intro_machine_learning/intro_machine_learning_practical.ipynb)
+
+## Further resources

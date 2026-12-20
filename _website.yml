@@ -1,0 +1,78 @@
+website:
+  title: "Data Science for Spatial Systems"
+  image: "img/logo/full_sm.png"
+  repo-url: https://github.com/huanfachen/DSSS_2025/
+  repo-actions: [issue]
+  favicon: "/img/favicon.ico"
+  open-graph: 
+    locale: en_GB
+    site-name: Foundations
+  page-navigation: true
+  reader-mode: true
+  bread-crumbs: false
+  page-footer: 
+    left: "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 2025–, Huanfa Chen, Adam Dennett, Bea Taylor"
+    center: "![](/img/logo/logo_only_sm.png){height=25} Data Science for Spatial Systems"
+    right: 
+      - icon: github
+        href: https://github.com/huanfachen/DSSS_2025
+      - icon: LinkedIn 
+        href: https://www.linkedin.com/in/huanfa-chen/
+  navbar:
+    background: primary
+    search: true
+    logo: "/img/logo/logo_only_sm.png"
+    collapse: true
+    collapse-below: md
+    left:
+      - text: "Setup"
+        href: setup/index.qmd
+      - sidebar:schedule
+      - sidebar:assessments
+      - text: "Getting Help"
+        href: help.qmd
+
+  sidebar:
+    - id: assessments
+      style: "docked"
+      title: "Assessments"
+      contents:
+        - text: "Overview"
+          href: assessments/index.qmd
+      
+    - id: schedule
+      style: "docked"
+      title: "Week-by-Week"
+      contents:
+        - text: "Overview"
+          href: sessions/index.qmd
+        - section: "Part 1: Supervised Learning"
+          contents:
+          - text: "1. Introduction to machine learning"
+            href: sessions/week1.qmd
+          - text: "2. Supervised Learning Metrics"
+            href: sessions/week2.qmd
+          - text: "3. Supervised Learning Workflow"
+            href: sessions/week3.qmd
+        - section: "Part 2: Methods"
+          contents:
+          - text: "4. Tree-based Methods"
+            href: sessions/week4.qmd          
+          - text: "5. Neural Networks"
+            href: sessions/week5.qmd
+          - text: "6. Graph Neural Networks"
+            href: sessions/week6.qmd 
+        - section: "Part 3: Advanced Topics"
+          contents:
+          - text: "7. Model Interpretation" 
+            href: sessions/week7.qmd
+          - text: "8. Feature Selection" 
+            href: sessions/week8.qmd          
+          - text: "9. Imbalanced Data"
+            href: sessions/week9.qmd
+          - text: "10. Testing Machine Learning Systems"
+            href: sessions/week10.qmd
+          # - text: "11. Machine Learning Operations"
+          #   href: sessions/week11.qmd
+        - text: "Bibliography"
+          href: references.qmd

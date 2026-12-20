@@ -1,0 +1,16 @@
+numpy
+pandas
+jupyter
+scipy
+matplotlib
+tabulate
+scikit-learn
+seaborn
+xgboost==2.1.*
+tensorflow
+torch
+torch_geometric
+shap
+lime
+statsmodels
+imblearn
