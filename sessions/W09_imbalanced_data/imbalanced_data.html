@@ -218,7 +218,7 @@
 
 <p><span style="margin:0px; font-weight:700;" class="author">Huanfa Chen</span> - huanfa.chen@ucl.ac.uk </p>
 
-<p style="opacity: 0.8">13/03/2026</p>
+<p style="opacity: 0.8">21 December 2026</p>
 
 
 </section>
@@ -236,7 +236,7 @@
 - y_pred_2: Predicts some positives correctly but misses others
 - y_pred_3: A mix of errors --></li>
 </ul>
-<div id="44e77976" class="cell" data-execution_count="1">
+<div id="697ef1dc" class="cell" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -331,7 +331,7 @@
 </section>
 <section id="precision-recall-curve-with-varying-thresholds" class="slide level2">
 <h2>Precision-Recall Curve with varying thresholds</h2>
-<div id="36fbb1ad" class="cell" data-execution_count="2">
+<div id="b84030d6" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -346,7 +346,7 @@
 <ul>
 <li>RF classifiers don’t support threshold tuning, so we use <code>TunedThresholdClassifierCV</code> from <code>sklearn</code> to tune threshold with CV</li>
 </ul>
-<div id="c1b85df7" class="cell" data-execution_count="3">
+<div id="5a2a9eb5" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a aria-label="1"></a><span class="im">from</span> sklearn.datasets <span class="im">import</span> load_breast_cancer</span>
 <span id="cb1-2"><a aria-label="2"></a><span class="im">from</span> sklearn.ensemble <span class="im">import</span> RandomForestClassifier</span>
 <span id="cb1-3"><a aria-label="3"></a><span class="im">from</span> sklearn.metrics <span class="im">import</span> recall_score</span>
@@ -404,7 +404,7 @@ Test recall at optimal threshold: 1.0000</code></pre>
 </section>
 <section id="class-weights-in-tree-based-methods" class="slide level2">
 <h2>Class-Weights in tree-based methods</h2>
-<div id="b91432bc" class="cell" data-execution_count="4">
+<div id="c73ccbf3" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -615,7 +615,7 @@ print(classification_report(y_test, y_pred, target_names=['Benign', 'Malignant']
 </section>
 <section id="sklearn-pipelines-no-resampling" class="slide level2">
 <h2>sklearn pipelines (no resampling)</h2>
-<div id="495dec02" class="cell" data-execution_count="8">
+<div id="a2405d3d" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a aria-label="1"></a><span class="co"># train/test split</span></span>
 <span id="cb4-2"><a aria-label="2"></a>X_train, X_test, y_train, y_test <span class="op">=</span> train_test_split(</span>
 <span id="cb4-3"><a aria-label="3"></a>    X, y, test_size<span class="op">=</span><span class="fl">0.2</span>, random_state<span class="op">=</span><span class="dv">42</span>, stratify<span class="op">=</span>y</span>
@@ -639,7 +639,7 @@ print(classification_report(y_test, y_pred, target_names=['Benign', 'Malignant']
 <li>Sampler only runs during fit, NOT at prediction</li>
 <li>This is achieved by <code>from imblearn.pipeline import Pipeline</code></li>
 </ul>
-<div id="99f37fec" class="cell" data-execution_count="9">
+<div id="57e89f94" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-label="1"></a><span class="im">from</span> imblearn.pipeline <span class="im">import</span> Pipeline <span class="im">as</span> ImbPipeline</span>
 <span id="cb5-2"><a aria-label="2"></a><span class="im">from</span> imblearn.under_sampling <span class="im">import</span> RandomUnderSampler</span>
 <span id="cb5-3"><a aria-label="3"></a></span>

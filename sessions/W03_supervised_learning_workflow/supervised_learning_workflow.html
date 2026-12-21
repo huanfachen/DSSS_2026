@@ -217,7 +217,7 @@
 
 <p><span style="margin:0px; font-weight:700;" class="author">Huanfa Chen</span> - huanfa.chen@ucl.ac.uk </p>
 
-<p style="opacity: 0.8">13/12/2025</p>
+<p style="opacity: 0.8">21 December 2026</p>
 
 
 </section>
@@ -327,7 +327,7 @@ y_i &amp;\in
 
 
 
-::: {#f2e03011 .cell execution_count=2}
+::: {#5c8a6541 .cell execution_count=2}
 
 ::: {.cell-output .cell-output-stdout}
 ```
@@ -502,7 +502,7 @@ accuracy: 0.7692307692307693
 <li>Fixed train-val-test split: results depend on split</li>
 <li>High variance in best k and test score, not robust</li>
 </ul>
-<div id="6e345cdf" class="cell" data-execution_count="3">
+<div id="fba50738" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-stdout">
 <pre><code>   random_seed  best_validation_score  best_k  test_set_score
 0            0                    0.7       5        0.846154
@@ -535,7 +535,7 @@ accuracy: 0.7692307692307693
 </section></section>
 <section id="grid-search-with-cv-code" class="title-slide slide level1 center">
 <h1>Grid-Search with CV (Code)</h1>
-<div id="15130e95" class="cell" data-execution_count="4">
+<div id="333bacfd" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a aria-label="1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> cross_val_score</span>
 <span id="cb3-2"><a aria-label="2"></a></span>
 <span id="cb3-3"><a aria-label="3"></a>X_train, X_test, y_train, y_test <span class="op">=</span> train_test_split(X, y)</span>
@@ -551,7 +551,7 @@ accuracy: 0.7692307692307693
 <span id="cb3-13"><a aria-label="13"></a>knn.fit(X_train, y_train)</span>
 <span id="cb3-14"><a aria-label="14"></a><span class="bu">print</span>(<span class="ss">f"test-set score: </span><span class="sc">{</span>knn<span class="sc">.</span>score(X_test, y_test)<span class="sc">:.3f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>test-set score: 0.846</code></pre>
+<pre><code>test-set score: 0.692</code></pre>
 </div>
 </div>
 </section>
@@ -565,7 +565,7 @@ accuracy: 0.7692307692307693
 
 <section id="gridsearchcv-code" class="title-slide slide level1 center">
 <h1>GridSearchCV (Code)</h1>
-<div id="8aefe712" class="cell" data-execution_count="5">
+<div id="93367884" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a aria-label="1"></a><span class="im">from</span> sklearn.model_selection <span class="im">import</span> GridSearchCV</span>
 <span id="cb5-2"><a aria-label="2"></a></span>
 <span id="cb5-3"><a aria-label="3"></a>X_train, X_test, y_train, y_test <span class="op">=</span> train_test_split(X, y, stratify<span class="op">=</span>y)</span>
@@ -578,7 +578,7 @@ accuracy: 0.7692307692307693
 <span id="cb5-10"><a aria-label="10"></a><span class="bu">print</span>(<span class="st">"best parameters:"</span>, grid.best_params_)</span>
 <span id="cb5-11"><a aria-label="11"></a><span class="bu">print</span>(<span class="ss">f"test-set score: </span><span class="sc">{</span>grid<span class="sc">.</span>score(X_test, y_test)<span class="sc">:.3f}</span><span class="ss">"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>best parameters: {'n_neighbors': np.int64(19)}
+<pre><code>best parameters: {'n_neighbors': np.int64(23)}
 test-set score: 0.846</code></pre>
 </div>
 </div>
@@ -587,7 +587,7 @@ test-set score: 0.846</code></pre>
 <section>
 <section id="gridsearchcv-results" class="title-slide slide level1 center">
 <h1>GridSearchCV Results</h1>
-<div id="023f35a1" class="cell" data-execution_count="6">
+<div id="641fc11b" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a aria-label="1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb7-2"><a aria-label="2"></a>results <span class="op">=</span> pd.DataFrame(grid.cv_results_)</span>
 <span id="cb7-3"><a aria-label="3"></a>results.params.head()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
