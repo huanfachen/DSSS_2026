@@ -4,7 +4,7 @@ title: "Testing ML Systems"
 author: 
   - name: "Huanfa Chen"
 email: "huanfa.chen@ucl.ac.uk"
-date-as-string: "23/03/2026"
+date-as-string: "21 December 2026"
 from: markdown+emoji
 format:
   revealjs:

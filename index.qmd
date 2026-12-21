@@ -1,11 +1,11 @@
 ---
 format: html
 title: "Welcome"
-author: "Huanfa Chen, Steven Gray"
+author: "Huanfa Chen, Esra Suel, Clara Peiret-Garcia"
 date: last-modified
 ---
 
-The *Data Science for Spatial Systems* (DSSS, CASA0006) module is a optional element of CASA's [MSc/MRes USS Course](https://www.ucl.ac.uk/bartlett/casa/study) and is intended provide an introduction to advanced computational techniques in spatial analysis and spatial data sicence.
+The *Data Science for Spatial Systems* (DSSS, CASA0006) module is a optional element of CASA's [MSc/MRes USS Course](https://www.ucl.ac.uk/bartlett/casa/study) and aims to provide an introduction to advanced computational techniques in spatial analysis and spatial data sicence.
 
 As with any computational analysis, spatial data science is built on two pillars: methods and data. In recent years, the rapid development of Artificial Intelligence (AI), particularly deep learning and large language models, has introduced new transformative techniques. These advancements make it possible to analyse large and heterogeneous datasets. For example, we can now combine census data, remote sensing images, street-view imagery, and text to understand complex issues like *urban security* or *urban heat island effect*, all on a standard laptop.
 

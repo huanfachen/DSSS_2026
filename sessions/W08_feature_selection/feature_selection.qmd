@@ -4,7 +4,7 @@ title: "Feature Selection for Supervised Machine Learning"
 author: 
   - name: "Huanfa Chen"
 email: "huanfa.chen@ucl.ac.uk"
-date-as-string: "09/03/2026"
+date-as-string: "21 December 2026"
 from: markdown+emoji
 format:
   revealjs:
